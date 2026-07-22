@@ -1,4 +1,4 @@
-import { Box } from "lucide-react";
+
 import { useOutletContext } from "react-router";
 import Button from "./ui/Button";
 
@@ -28,7 +28,7 @@ const Navbar = () => {
             <nav className="inner">
                 <div className="left">
                     <div className="brand">
-                        <Box  className="logo" />
+                        <img src="/Logo.png" alt="Home Architecture" className="logo" />
 
                         <span className="name">
                             Home Architecture

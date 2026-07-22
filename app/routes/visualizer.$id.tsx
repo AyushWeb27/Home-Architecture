@@ -1,4 +1,4 @@
-import { Box, Download, RefreshCcw, Share2, X } from "lucide-react";
+import { Download, RefreshCcw, Share2, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { ReactCompareSlider, ReactCompareSliderImage } from "react-compare-slider";
 import { useNavigate, useOutletContext, useParams } from "react-router";
@@ -114,7 +114,7 @@ const VisualizerId = () => {
         <div className="visualizer">
             <nav className="topbar">
                 <div className="brand">
-                    <Box className="logo" />
+                    <img src="/Logo.png" alt="Home Architecture" className="logo" />
 
                     <span className="name">Home Architecture</span>
                 </div>
