@@ -564,6 +564,94 @@
             }
         }
 
+        .how-it-works {
+            @apply py-24 bg-background relative border-b border-zinc-100;
+
+            .section-inner {
+                @apply max-w-7xl mx-auto px-6;
+
+                .section-head {
+                    @apply flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6;
+
+                    .copy {
+                        @apply max-w-2xl;
+
+                        h2 {
+                            @apply text-4xl font-serif text-black mb-4;
+                        }
+
+                        p {
+                            @apply text-zinc-500 text-lg;
+                        }
+                    }
+                }
+
+                .demo-diagram {
+                    @apply flex flex-col md:flex-row items-start md:items-center justify-center gap-6 md:gap-4;
+
+                    .demo-step {
+                        @apply flex flex-col items-center w-full md:w-1/3;
+
+                        .step-card {
+                            @apply relative w-full bg-white rounded-2xl border border-zinc-200 p-6 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1;
+
+                            .step-number {
+                                @apply absolute -top-3 -left-3 w-8 h-8 rounded-full bg-primary text-white text-xs font-bold flex items-center justify-center shadow-md;
+                            }
+
+                            .step-icon {
+                                @apply w-12 h-12 rounded-xl bg-orange-100 flex items-center justify-center mx-auto mb-4;
+
+                                .icon {
+                                    @apply w-6 h-6 text-primary;
+                                }
+                            }
+
+                            h3 {
+                                @apply text-lg font-serif font-bold text-black text-center mb-2;
+                            }
+
+                            p {
+                                @apply text-xs text-zinc-500 text-center leading-relaxed mb-4;
+                            }
+
+                            .step-image-wrapper {
+                                @apply relative rounded-xl overflow-hidden bg-zinc-100 aspect-4/3 border border-zinc-100;
+
+                                .step-image {
+                                    @apply w-full h-full object-cover transition-transform duration-500 hover:scale-105;
+                                }
+
+                                .step-image-overlay {
+                                    @apply absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/60 to-transparent p-3;
+
+                                    span {
+                                        @apply text-white text-[10px] font-bold uppercase tracking-wider;
+                                    }
+                                }
+                            }
+                        }
+
+                        .step-connector {
+                            @apply flex items-center justify-center py-4 md:py-0 md:px-2;
+
+                            .connector-line {
+                                @apply hidden md:block w-12 h-px bg-zinc-300;
+                            }
+
+                            .connector-arrow {
+                                @apply block md:hidden w-8 h-8 rounded-full bg-zinc-100 border border-zinc-200 flex items-center justify-center rotate-90;
+
+                                .arrow-icon {
+                                    @apply w-4 h-4 text-zinc-400;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
         .partners {
             @apply border-t border-zinc-200 py-12 bg-white;
 
@@ -586,6 +674,26 @@
                     }
                 }
             }
+        }
+    }
+
+    .site-footer {
+        @apply border-t border-zinc-200 bg-white mt-auto;
+
+        .footer-inner {
+            @apply max-w-7xl mx-auto px-6 py-8 flex flex-col md:flex-row items-center justify-between gap-4;
+        }
+
+        .footer-copyright {
+            @apply text-xs text-zinc-400 font-mono uppercase tracking-wider;
+        }
+
+        .footer-credit {
+            @apply text-xs text-zinc-500 font-mono uppercase tracking-wider;
+        }
+
+        .footer-link {
+            @apply font-bold text-primary hover:text-orange-600 transition-colors;
         }
     }
 

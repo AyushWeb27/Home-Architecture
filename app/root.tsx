@@ -7,14 +7,15 @@ import {
   ScrollRestoration,
 } from "react-router";
 
+import { useEffect, useState } from "react";
+import Footer from "../components/Footer";
+import {
+  getCurrentUser,
+  signIn as puterSignIn,
+  signOut as puterSignOut,
+} from "../lib/puter.action";
 import type { Route } from "./+types/root";
 import "./app.css";
-import {useEffect, useState} from "react";
-import {
-    getCurrentUser,
-    signIn as puterSignIn,
-    signOut as puterSignOut,
-} from "../lib/puter.action";
 
 export const links: Route.LinksFunction = () => [
   { rel: "preconnect", href: "https://fonts.googleapis.com" },
@@ -91,7 +92,8 @@ export default function App() {
       <main className="min-h-screen bg-background text-foreground relative z-10">
         <Outlet
             context={{ ...authState, refreshAuth, signIn, signOut }}
-        />;
+        />
+        <Footer />
       </main>
   )
 }
